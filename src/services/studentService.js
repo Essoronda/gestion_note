@@ -1,4 +1,4 @@
-import StudentRepository from "../repositories/StudentRepository.js";
+import StudentRepository from "../repositorys/StudentRepository.js";
 
 export default class StudentService {
   constructor() {
